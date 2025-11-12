@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Simple E‑Commerce — Home</title>
+		<link rel="stylesheet" href="index.css" />
+		<script defer src="e.js"></script>
+	</head>
+	<body>
+		<header class="nav-wrap">
+			<div class="nav container">
+				<a class="logo" href="index.html">Shopify</a>
+				<nav class="nav-links">
+					<a href="index.html">Home</a>
+					<a href="products.html">Products</a>
+					<a href="contact.html">Contact</a>
+				</nav>
+				<div class="cart-btn" id="cart-button" title="View cart">
+					🛒 <span id="cart-count">0</span>
+				</div>
+			</div>
+		</header>
+
+		<main>
+			<section class="hero container">
+				<h1>Welcome to Shopify</h1>
+				<p>Simple, clean e‑commerce demo built with plain HTML, CSS and JavaScript.</p>
+				<p><a class="btn" href="products.html">Browse Products</a></p>
+			</section>
+
+			<section class="container featured">
+				<h2>Featured products</h2>
+				<div id="featured-products" class="grid"></div>
+			</section>
+		</main>
+
+		<footer class="site-footer container">
+			<p>&copy; <span id="year"></span> ShopSimple — Demo project</p>
+		</footer>
+
+		<!-- cart modal is injected by e.js -->
+	</body>
+</html>

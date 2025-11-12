@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Contact — Shopify</title>
+		<link rel="stylesheet" href="index.css" />
+		<script defer src="e.js"></script>
+	</head>
+	<body>
+		<header class="nav-wrap">
+			<div class="nav container">
+				<a class="logo" href="index.html">Shopify</a>
+				<nav class="nav-links">
+					<a href="index.html">Home</a>
+					<a href="products.html">Products</a>
+					<a href="contact.html">Contact</a>
+				</nav>
+				<div class="cart-btn" id="cart-button" title="View cart">
+					🛒 <span id="cart-count">0</span>
+				</div>
+			</div>
+		</header>
+
+		<main>
+			<section class="container contact">
+				<h1>Contact Us</h1>
+				<form id="contact-form">
+					<label for="name">Name</label>
+					<input id="name" name="name" type="text" required />
+
+					<label for="email">Email</label>
+					<input id="email" name="email" type="email" required />
+
+					<label for="message">Message</label>
+					<textarea id="message" name="message" rows="6" required></textarea>
+
+					<button class="btn" type="submit">Send Message</button>
+				</form>
+			</section>
+		</main>
+
+		<footer class="site-footer container">
+			<p>&copy; <span id="year"></span> ShopSimple</p>
+		</footer>
+	</body>
+</html>
